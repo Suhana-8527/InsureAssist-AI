@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": 1,
+    "category": "claim_status",
+    "question": "How can I check my insurance claim status?",
+    "answer": "You can check your claim status using your claim ID or policy number. Our support team can help you track the progress."
+  },
+  {
+    "id": 2,
+    "category": "premium",
+    "question": "How can I pay my insurance premium?",
+    "answer": "You can pay your insurance premium through the online payment portal using UPI, debit card, credit card or net banking."
+  },
+  {
+    "id": 3,
+    "category": "policy_details",
+    "question": "How can I view my policy details?",
+    "answer": "You can view your policy details using your policy number through the customer portal."
+  },
+  {
+    "id": 4,
+    "category": "renewal",
+    "question": "How can I renew my insurance policy?",
+    "answer": "You can renew your insurance policy online before its expiry date through the renewal section."
+  },
+  {
+    "id": 5,
+    "category": "cancellation",
+    "question": "How can I cancel my insurance policy?",
+    "answer": "To request policy cancellation, contact customer support with your policy number and cancellation reason. Terms and conditions apply."
+  },
+  {
+    "id": 6,
+    "category": "documents",
+    "question": "Which documents are required for an insurance claim?",
+    "answer": "Commonly required documents include the policy document, claim form, identity proof and relevant supporting bills or reports. Requirements vary by claim type."
+  }
+]
